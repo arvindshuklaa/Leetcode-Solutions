@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-11T09:37:35.804Z",
+  "updatedAt": "2026-12-04T17:02:29.574Z",
   "problems": [
     {
       "frontendId": "12",
@@ -484,6 +484,26 @@
           "path": "3541-find-most-frequent-vowel-and-consonant/3541-find-most-frequent-vowel-and-consonant.cpp",
           "sha": "4bc195ec3c71baa81ea818b794845b7ceb1a93ae",
           "lastSyncedAt": "2026-10-13T16:34:35.172Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3884",
+      "title": "First Matching Character From Both Ends",
+      "slug": "first-matching-character-from-both-ends",
+      "problemName": "3884-first-matching-character-from-both-ends",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+      "folderPath": "3884-first-matching-character-from-both-ends/",
+      "readmePath": "3884-first-matching-character-from-both-ends/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3884-first-matching-character-from-both-ends.cpp",
+          "path": "3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.cpp",
+          "sha": "87ca4606d08cf2a9b162e3bfb214901744d41ab3",
+          "lastSyncedAt": "2026-12-04T17:02:29.574Z"
         }
       ]
     }
