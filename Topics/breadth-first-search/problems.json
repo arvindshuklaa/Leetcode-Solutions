@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-10-13T16:37:17.174Z",
+  "updatedAt": "2026-12-06T16:14:24.616Z",
   "problems": [
     {
       "frontendId": "112",
@@ -24,6 +24,26 @@
           "path": "0112-path-sum/0112-path-sum.cpp",
           "sha": "2355fe4879c288ddbb5980f9328c91f76937dfc9",
           "lastSyncedAt": "2026-10-13T16:37:17.174Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "226",
+      "title": "Invert Binary Tree",
+      "slug": "invert-binary-tree",
+      "problemName": "0226-invert-binary-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/invert-binary-tree/",
+      "folderPath": "0226-invert-binary-tree/",
+      "readmePath": "0226-invert-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0226-invert-binary-tree.cpp",
+          "path": "0226-invert-binary-tree/0226-invert-binary-tree.cpp",
+          "sha": "fe2edffb8612ebc06f81c36c8b7fdd766033c5ad",
+          "lastSyncedAt": "2026-12-06T16:14:24.616Z"
         }
       ]
     }
