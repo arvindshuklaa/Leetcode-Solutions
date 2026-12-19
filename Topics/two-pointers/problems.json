@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-04T17:02:29.574Z",
+  "updatedAt": "2026-12-19T10:56:11.912Z",
   "problems": [
     {
       "frontendId": "11",
@@ -424,6 +424,26 @@
           "path": "1768-merge-strings-alternately/1768-merge-strings-alternately.cpp",
           "sha": "c5a42e01842d6167ef42063dde04fd656808432b",
           "lastSyncedAt": "2026-10-18T22:29:18.769Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1961",
+      "title": "Check If String Is a Prefix of Array",
+      "slug": "check-if-string-is-a-prefix-of-array",
+      "problemName": "1961-check-if-string-is-a-prefix-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/",
+      "folderPath": "1961-check-if-string-is-a-prefix-of-array/",
+      "readmePath": "1961-check-if-string-is-a-prefix-of-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1961-check-if-string-is-a-prefix-of-array.cpp",
+          "path": "1961-check-if-string-is-a-prefix-of-array/1961-check-if-string-is-a-prefix-of-array.cpp",
+          "sha": "3471eb75816e6dc0d28d3e23d5c8d8bc23d8c79e",
+          "lastSyncedAt": "2026-12-19T10:56:11.912Z"
         }
       ]
     },
