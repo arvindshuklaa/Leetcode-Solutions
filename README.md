@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 12 | 10 | 1 | 1 |
+| 15 | 13 | 1 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 8 days | 12 |
+| 1 days | 8 days | 15 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-04 | 1 |
 | 2026-11-05 | 1 |
 | 2026-11-06 | 1 |
 | 2026-11-07 | 1 |
@@ -27,39 +26,42 @@ Contains topicwise list of solved problems.
 | 2026-11-15 | 1 |
 | 2026-11-19 | 1 |
 | 2026-11-30 | 1 |
+| 2026-12-04 | 1 |
+| 2026-12-06 | 1 |
+| 2026-12-19 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| String | 8 | 67% |
-| Array | 6 | 50% |
-| Hash Table | 4 | 33% |
-| Counting | 3 | 25% |
-| Two Pointers | 2 | 17% |
-| Bit Manipulation | 1 | 8% |
-| Dynamic Programming | 1 | 8% |
-| Linked List | 1 | 8% |
-| Math | 1 | 8% |
-| Prefix Sum | 1 | 8% |
+| String | 10 | 67% |
+| Array | 7 | 47% |
+| Hash Table | 4 | 27% |
+| Two Pointers | 4 | 27% |
+| Counting | 3 | 20% |
+| Binary Tree | 1 | 7% |
+| Bit Manipulation | 1 | 7% |
+| Breadth-First Search | 1 | 7% |
+| Depth-First Search | 1 | 7% |
+| Dynamic Programming | 1 | 7% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 97 |
+| [Array](Topics/array/) | 98 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 23 |
-| [Binary Tree](Topics/binary-tree/) | 2 |
+| [Binary Tree](Topics/binary-tree/) | 3 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 16 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 2 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Brainteaser](Topics/brainteaser/) | 3 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 1 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 2 |
 | [Bubble Sort](Topics/bubble-sort/) | 2 |
 | [Counting](Topics/counting/) | 12 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 2 |
+| [Depth-First Search](Topics/depth-first-search/) | 3 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 5 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 12 |
 | [Enumeration](Topics/enumeration/) | 4 |
@@ -94,11 +96,11 @@ Contains topicwise list of solved problems.
 | [Simulation](Topics/simulation/) | 9 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 29 |
-| [String](Topics/string/) | 24 |
+| [String](Topics/string/) | 26 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
-| [Tree](Topics/tree/) | 2 |
-| [Two Pointers](Topics/two-pointers/) | 26 |
+| [Tree](Topics/tree/) | 3 |
+| [Two Pointers](Topics/two-pointers/) | 28 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 1 |
 <!---LeetHub Summary End-->
